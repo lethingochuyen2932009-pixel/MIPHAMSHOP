@@ -1,0 +1,325 @@
+/* ===== TỔNG THỂ ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main {
+    padding: 20px 0;
+}
+
+/* ===== KHU VỰC CHI TIẾT SẢN PHẨM ===== */
+.productWrapper {
+    display: flex;
+    gap: 40px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    margin-bottom: 50px;
+}
+
+/* ===== BÊN TRÁI ===== */
+.imageSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainImgWrapper {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fdfdfd;
+    border: 1px solid #f0f0f0;
+}
+
+.mainImg {
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+/* dots */
+.dotsContainer {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #e0e0e0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.activeDot {
+    background: #ff4d6d;
+    width: 25px;
+    border-radius: 10px;
+}
+
+/* ===== BÊN PHẢI ===== */
+.infoSection {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #888;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #888;
+}
+
+.breadcrumb a:hover {
+    color: #ff4d6d;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.priceRow {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fffafa;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px dashed #ffccd5;
+}
+
+.currentPrice {
+    font-size: 30px;
+    font-weight: 800;
+    color: #d0021b;
+}
+
+.oldPrice {
+    font-size: 18px;
+    text-decoration: line-through;
+    color: #999;
+}
+
+.discountBadge {
+    background: #d0021b;
+    color: #fff;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.divider {
+    height: 1px;
+    background: #eee;
+}
+
+.description {
+    color: #555;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.statusBox strong {
+    color: #28a745;
+}
+
+/* ===== ACTIONS ===== */
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+/* quantity */
+.qtyBox {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.quantityInput {
+    width: 60px;
+    height: 50px;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    outline: none;
+}
+
+/* ===== NÚT THÊM VÀO GIỎ HÀNG (ĐỒNG STYLE) ===== */
+.addToCartBtn {
+    flex: 1;
+    height: 50px;
+    background: #fff;
+    color: #ff4d6d;
+    border: 2px solid #ff4d6d;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.addToCartBtn:hover {
+    background: #ff4d6d;
+    color: #fff;
+}
+
+/* ===== NÚT MUA NGAY ===== */
+.buyBtn {
+    flex: 1;
+    height: 50px;
+    background: #ff4d6d;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buyBtn:hover {
+    background: #e63958;
+}
+
+/* ===== SẢN PHẨM TƯƠNG TỰ ===== */
+.relatedSection {
+    margin-top: 60px;
+    padding: 40px 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.relatedTitle {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.relatedGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.relatedCard {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    transition: 0.3s;
+    background: #fff;
+}
+
+.relatedCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.relatedCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.relatedCard h4 {
+    font-size: 16px;
+    margin: 10px 0;
+    min-height: 40px;
+}
+
+.relatedCard p {
+    color: #d0021b;
+    font-weight: bold;
+}
+
+.viewBtn {
+    padding: 8px 15px;
+    border: 1px solid #ff4d6d;
+    color: #ff4d6d;
+    border-radius: 6px;
+    cursor: pointer;
+    background: white;
+    margin-top: auto;
+    transition: 0.3s;
+}
+
+.viewBtn:hover {
+    background: #ff4d6d;
+    color: white;
+}
+
+/* ===== MODAL ===== */
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modalContent {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    width: 420px;
+    text-align: center;
+    position: relative;
+}
+
+.closeBtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.modalPrice {
+    color: #d0021b;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 992px) {
+    .productWrapper {
+        flex-direction: column;
+    }
+
+    .mainImgWrapper {
+        height: 350px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}

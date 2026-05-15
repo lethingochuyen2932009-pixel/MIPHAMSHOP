@@ -1,0 +1,111 @@
+/* Container chính */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+}
+
+/* Lưới sản phẩm */
+.mainContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 20px 0;
+}
+
+/* Từng khối sản phẩm */
+.product {
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product:hover {
+  transform: translateY(-10px); /* Nhấc nhẹ sản phẩm lên khi di chuột */
+  box-shadow: 0 10px 25px rgba(230, 152, 152, 0.1);
+}
+
+/* Hình ảnh sản phẩm */
+.productImage {
+  padding: 15px;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+}
+
+.productImage img {
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Tên sản phẩm */
+.productName h5 {
+  font-size: 1.1rem;
+  margin: 15px 0 10px 0;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Giá tiền */
+.productPrice {
+  padding: 0 15px;
+  text-align: center;
+}
+
+.price {
+  display: block;
+  font-size: 1.2rem;
+  color: #d0021b; /* Màu đỏ giá hiện tại */
+  font-weight: bold;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9rem;
+  margin-right: 8px;
+}
+
+.percent {
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+/* Thanh trạng thái suất (Còn 30/30) */
+.productRemain {
+  margin: 15px;
+  padding: 8px;
+  background: linear-gradient(90deg, #cc7992, #ff4d6d);
+  border-radius: 20px;
+  color: white;
+  font-size: 0.85rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Nút Mua ngay */
+.buyButton {
+  margin-top: auto;
+}
+
+.buyButton a {
+  display: block;
+  text-align: center;
+  padding: 12px 0;
+  background-color: #f0f5ff; /* Màu xanh nhạt nhẹ nhàng */
+  color: #ff4d6d;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.buyButton a:hover {
+  background-color: #ff4d6d;
+  color: white;
+}
